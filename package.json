@@ -1,0 +1,28 @@
+{
+  "name": "@checkthepulse/community-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CheckThePulse Community Worker Agent - run checks from your own servers",
+  "bin": {
+    "ctp-community-worker": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "systeminformation": "^5.23.5",
+    "chalk": "^5.3.0",
+    "winston": "^3.13.0",
+    "uuid": "^10.0.0",
+    "vm2": "^3.9.19"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.3"
+  }
+}
